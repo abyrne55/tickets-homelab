@@ -65,7 +65,7 @@
     "intl-messageformat": "npm:intl-messageformat@^12.2.1",
     "jsqr": "npm:jsqr@^1.4.0",
     "liquidjs": "npm:liquidjs@^10.31.0",
-    "marked": "npm:marked@^18.3.0",
+    "marked": "npm:marked@^18.4.0",
     "promise-limit": "npm:promise-limit@2.7.0",
     "prosemirror-commands": "npm:prosemirror-commands@^1.7.2",
     "prosemirror-history": "npm:prosemirror-history@^1.5.2",
