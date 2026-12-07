@@ -66,7 +66,7 @@
     "npm:postmark@*": "4.0.7",
     "npm:promise-limit@2.7.0": "2.7.0",
     "npm:prosemirror-commands@^1.7.2": "1.7.2",
-    "npm:prosemirror-history@^1.5.2": "1.5.2",
+    "npm:prosemirror-history@^1.5.3": "1.5.3",
     "npm:prosemirror-inputrules@^1.5.1": "1.5.1",
     "npm:prosemirror-keymap@^1.2.3": "1.2.3",
     "npm:prosemirror-markdown@^1.14.0": "1.14.0",
@@ -1294,8 +1294,8 @@
         "prosemirror-transform"
       ]
     },
-    "prosemirror-history@1.5.2": {
-      "integrity": "sha512-/VCI9OUPT69PzzoKmLJ6xLTkMCXmpt/M6/tOlctR5DjSAinniYgjkw6Ao/Obmq/f5mG5csTQi6a9AWhwFVLSNA==",
+    "prosemirror-history@1.5.3": {
+      "integrity": "sha512-eVxyydMxDLDud1kfuLjv6TgNeu0gsjoSSZC88gRlZezUblmfhOjPPBI2Xe26619EwlO/0vdeeyio7DQTXj8GrA==",
       "dependencies": [
         "prosemirror-state",
         "prosemirror-transform",
@@ -1531,7 +1531,7 @@
       "npm:marked@^18.4.0",
       "npm:promise-limit@2.7.0",
       "npm:prosemirror-commands@^1.7.2",
-      "npm:prosemirror-history@^1.5.2",
+      "npm:prosemirror-history@^1.5.3",
       "npm:prosemirror-inputrules@^1.5.1",
       "npm:prosemirror-keymap@^1.2.3",
       "npm:prosemirror-markdown@^1.14.0",
