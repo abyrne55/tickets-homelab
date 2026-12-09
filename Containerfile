@@ -3,7 +3,7 @@ FROM quay.io/hummingbird/curl:8-builder AS build
 USER 0
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=denoland/deno extractVersion=^v(?<version>.*)$
-ARG DENO_VERSION=2.9.8
+ARG DENO_VERSION=2.9.9
 RUN dnf install -y unzip && dnf clean all
 RUN set -eu; \
     case "${TARGETARCH}" in \
