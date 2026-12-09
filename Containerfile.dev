@@ -3,7 +3,7 @@ FROM quay.io/hummingbird/curl:8-builder
 USER 0
 ARG TARGETARCH
 # renovate: datasource=github-releases depName=denoland/deno extractVersion=^v(?<version>.*)$
-ARG DENO_VERSION=2.9.8
+ARG DENO_VERSION=2.9.9
 # renovate: datasource=github-releases depName=biomejs/biome extractVersion=^@biomejs/biome@(?<version>.*)$
 ARG BIOME_VERSION=2.6.10
 # renovate: datasource=github-releases depName=stripe/stripe-mock extractVersion=^v(?<version>.*)$
