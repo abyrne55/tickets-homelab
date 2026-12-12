@@ -60,7 +60,7 @@
     "@std/testing/bdd": "./test/test-utils/bdd.ts",
     "esbuild": "npm:esbuild@^0.28.2",
     "fast-check": "npm:fast-check@^4.11.0",
-    "fflate": "npm:fflate@^0.8.3",
+    "fflate": "npm:fflate@^0.8.4",
     "happy-dom": "npm:happy-dom@^21.0.4",
     "intl-messageformat": "npm:intl-messageformat@^12.2.1",
     "jsqr": "npm:jsqr@^1.4.0",
