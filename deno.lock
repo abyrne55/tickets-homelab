@@ -53,7 +53,7 @@
     "npm:cross-fetch@4.1.0": "4.1.0",
     "npm:esbuild@~0.28.2": "0.28.2",
     "npm:fast-check@^4.11.0": "4.11.0",
-    "npm:fflate@~0.8.3": "0.8.3",
+    "npm:fflate@~0.8.4": "0.8.4",
     "npm:happy-dom@20.0.11": "20.0.11",
     "npm:happy-dom@^21.0.4": "21.0.4",
     "npm:intl-messageformat@^12.2.1": "12.2.1",
@@ -1027,8 +1027,8 @@
         "web-streams-polyfill"
       ]
     },
-    "fflate@0.8.3": {
-      "integrity": "sha512-tbZNuJrLwGUp3zshBtdy4W+ORxZuIh8a5ilyIEQDC5rY1f3U20JMry0Ll3WBzU58EZKsEuJFXhb5gwv8CsPvgA=="
+    "fflate@0.8.4": {
+      "integrity": "sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ=="
     },
     "follow-redirects@1.16.2": {
       "integrity": "sha512-/kVP2U8z596Ia0gwFrwyIeo74ta5aVmSeU1FfAUMAmcEP5EP7zydmag3SLiN64NaRKef3lxsq7i/g7ltJQDGow=="
@@ -1523,7 +1523,7 @@
       "npm:@sentry/deno@^10.78.0",
       "npm:esbuild@~0.28.2",
       "npm:fast-check@^4.11.0",
-      "npm:fflate@~0.8.3",
+      "npm:fflate@~0.8.4",
       "npm:happy-dom@^21.0.4",
       "npm:intl-messageformat@^12.2.1",
       "npm:jsqr@^1.4.0",
