@@ -48,8 +48,8 @@
     "npm:@libsql/core@0.17.2": "0.17.2",
     "npm:@libsql/hrana-client@0.9.0": "0.9.0",
     "npm:@sendgrid/mail@*": "8.1.6",
-    "npm:@sentry/core@^10.78.1": "10.78.1",
-    "npm:@sentry/deno@^10.78.1": "10.78.1",
+    "npm:@sentry/core@^10.78.2": "10.78.2",
+    "npm:@sentry/deno@^10.78.2": "10.78.2",
     "npm:cross-fetch@4.1.0": "4.1.0",
     "npm:esbuild@~0.28.2": "0.28.2",
     "npm:fast-check@^4.11.0": "4.11.0",
@@ -816,22 +816,22 @@
     "@sentry/conventions@0.16.0": {
       "integrity": "sha512-fO9PLmHdVURcSPUpWCItWAtgKiMwGdJHbovoSEyLplX5sxs2ugvI4CBPTrkkgqhObnZOD0CnWBKDzSVQYBKEyQ=="
     },
-    "@sentry/core@10.78.1": {
-      "integrity": "sha512-yFWh6MbhexgmQHSib7ciF00nUxXPpoyfbmEee9ptuVFeVLGJbkvi1P735jyAtGEIN9U5xyTJskrCKDDLR34hCA==",
+    "@sentry/core@10.78.2": {
+      "integrity": "sha512-UPFVVa58zPFkvKgjW/GfE1oEHLKyp+BX2O61nD3TCr/JJXkjcZjYGrWE6ukhenyiA0OjhXL5zh9rZ/Nrpnom5g==",
       "dependencies": [
         "@sentry/conventions"
       ]
     },
-    "@sentry/deno@10.78.1": {
-      "integrity": "sha512-JbmQBC3BaiBQcyGO4ZfW9dIrq1HXbwWZ3Zj/Bt9Hq0XyzPZsrpBgDa9vW5obrtXUXEIyhIr9c/bUdDIQ1lkggQ==",
+    "@sentry/deno@10.78.2": {
+      "integrity": "sha512-NT2oEDpiqio8fsgkuKgTm2omi3agOGi1A/ywo0IP842Ac24PurWah+BPjVhDNqLrMDcspGcQgJtBskZymJfWCQ==",
       "dependencies": [
         "@opentelemetry/api",
         "@sentry/core",
         "@sentry/server-utils"
       ]
     },
-    "@sentry/server-utils@10.78.1": {
-      "integrity": "sha512-Ibz0nJVnZq0wn9npUXv+wh8f4h7s2ri6fWDMTFw9cTHuld7R0sa4kIWpezblrhGW1DVeLHuddi10RYAfFQ3UKw==",
+    "@sentry/server-utils@10.78.2": {
+      "integrity": "sha512-t8wL1mc2AmVDYTlkhV8czqn/bENJy8WWGFsXAijXynYTF145b/dTeAoqXILMmPbdstJPMo+uEwNjenIfRyulkQ==",
       "dependencies": [
         "@sentry/conventions",
         "@sentry/core"
@@ -1519,8 +1519,8 @@
       "npm:@libsql/client@0.17.2",
       "npm:@libsql/core@0.17.2",
       "npm:@libsql/hrana-client@0.9.0",
-      "npm:@sentry/core@^10.78.1",
-      "npm:@sentry/deno@^10.78.1",
+      "npm:@sentry/core@^10.78.2",
+      "npm:@sentry/deno@^10.78.2",
       "npm:esbuild@~0.28.2",
       "npm:fast-check@^4.11.0",
       "npm:fflate@~0.8.4",
