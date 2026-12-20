@@ -69,7 +69,7 @@
     "npm:prosemirror-history@^1.5.3": "1.5.3",
     "npm:prosemirror-inputrules@^1.5.1": "1.5.1",
     "npm:prosemirror-keymap@^1.2.3": "1.2.3",
-    "npm:prosemirror-markdown@^1.14.2": "1.14.2",
+    "npm:prosemirror-markdown@^1.14.3": "1.14.3",
     "npm:prosemirror-model@^1.25.13": "1.25.13",
     "npm:prosemirror-schema-list@^1.6.1": "1.6.1",
     "npm:prosemirror-state@^1.4.3": "1.4.4",
@@ -867,8 +867,8 @@
         "debug"
       ]
     },
-    "argparse@3.0.4": {
-      "integrity": "sha512-fwWK3Zq22l4XJJjx5mcBHGikIk+hJqO+32dPm0Jur7+rtG5x1scOjSfdT9ZKeWHPpsya/l0HHK4tDImBkTrtvA=="
+    "argparse@3.0.5": {
+      "integrity": "sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw=="
     },
     "asynckit@0.4.0": {
       "integrity": "sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q=="
@@ -1185,8 +1185,8 @@
         "url-join"
       ]
     },
-    "markdown-it@15.1.0": {
-      "integrity": "sha512-E6taz2PK9J4gjjLUWLEbUO3l6wnlxUMY4rD221N9SQgusthhVyumVewMFdH+qSnIvD6y4Gq5pcEpIhUCeVnsCQ==",
+    "markdown-it@15.1.1": {
+      "integrity": "sha512-WFl3qzM6UE+l16RsKrMG36JkOZKNiKWqnhDvw5ImDyMyqsxYET5IZa8sl1q2I3kal99j+9MKi8xmvIaQ4DG2xg==",
       "dependencies": [
         "argparse",
         "entities@8.1.0",
@@ -1317,8 +1317,8 @@
         "w3c-keyname"
       ]
     },
-    "prosemirror-markdown@1.14.2": {
-      "integrity": "sha512-VTlKneEg8P0Tz3I1Y/FZRuwul1825EwjBPTa+tgVQAQzslmuW2ohUNYSQLQFY/bLcfuIA1XN8WtSj+jXXXnYPQ==",
+    "prosemirror-markdown@1.14.3": {
+      "integrity": "sha512-zQULUOsDGuSlT8Wn9XBkcbko70rs5C0USyf9Vm2ITKbxevwWuEsh5+mp8PZepoQIe6Bbp5o8adDHY0lD5RdKwg==",
       "dependencies": [
         "markdown-it",
         "prosemirror-model"
@@ -1534,7 +1534,7 @@
       "npm:prosemirror-history@^1.5.3",
       "npm:prosemirror-inputrules@^1.5.1",
       "npm:prosemirror-keymap@^1.2.3",
-      "npm:prosemirror-markdown@^1.14.2",
+      "npm:prosemirror-markdown@^1.14.3",
       "npm:prosemirror-model@^1.25.13",
       "npm:prosemirror-schema-list@^1.6.1",
       "npm:prosemirror-state@^1.4.4",
