@@ -56,7 +56,7 @@
     "npm:fflate@~0.8.4": "0.8.4",
     "npm:happy-dom@20.0.11": "20.0.11",
     "npm:happy-dom@^21.0.4": "21.0.4",
-    "npm:intl-messageformat@^12.2.1": "12.2.1",
+    "npm:intl-messageformat@^12.2.2": "12.2.2",
     "npm:jsqr@^1.4.0": "1.4.0",
     "npm:liquidjs@^10.31.0": "10.31.0",
     "npm:mailgun.js@*": "13.2.0",
@@ -1122,8 +1122,8 @@
     "immutable@5.2.1": {
       "integrity": "sha512-CgXNM1BhKqpMjFHTyqQSk09OWqzHNJ/U4BdeBgXoBdR2DdgBdOSv131cO1/YMgzopqnka3B/i949UaMLEKUxOA=="
     },
-    "intl-messageformat@12.2.1": {
-      "integrity": "sha512-GvlBHj5Blu0ro39QT/QEbX3I23GAYvDh9/B+l33NnXjmYe/UoqFgZjNZoqPa6QdWwAliP/i27y5JeKjFkqlbRA==",
+    "intl-messageformat@12.2.2": {
+      "integrity": "sha512-tDkCDsIeW9iuvFeowjsbwmGZbYUbnqVkanDlgkzUZl1H5Um7Tp7OJEHNeUpW5MQo5MxEM2XzPt8IZJ5TFv47YQ==",
       "dependencies": [
         "@formatjs/fast-memoize",
         "@formatjs/icu-messageformat-parser"
@@ -1525,7 +1525,7 @@
       "npm:fast-check@^4.11.1",
       "npm:fflate@~0.8.4",
       "npm:happy-dom@^21.0.4",
-      "npm:intl-messageformat@^12.2.1",
+      "npm:intl-messageformat@^12.2.2",
       "npm:jsqr@^1.4.0",
       "npm:liquidjs@^10.31.0",
       "npm:marked@^18.4.2",
