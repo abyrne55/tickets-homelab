@@ -59,7 +59,7 @@
     "@std/testing": "jsr:@std/testing@^1.0.21",
     "@std/testing/bdd": "./test/test-utils/bdd.ts",
     "esbuild": "npm:esbuild@^0.28.2",
-    "fast-check": "npm:fast-check@^4.11.1",
+    "fast-check": "npm:fast-check@^5.0.1",
     "fflate": "npm:fflate@^0.8.4",
     "happy-dom": "npm:happy-dom@^21.0.4",
     "intl-messageformat": "npm:intl-messageformat@^12.2.2",

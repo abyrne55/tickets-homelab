@@ -52,7 +52,7 @@
     "npm:@sentry/deno@^10.78.2": "10.78.2",
     "npm:cross-fetch@4.1.0": "4.1.0",
     "npm:esbuild@~0.28.2": "0.28.2",
-    "npm:fast-check@^4.11.1": "4.11.1",
+    "npm:fast-check@^5.0.1": "5.0.1",
     "npm:fflate@~0.8.4": "0.8.4",
     "npm:happy-dom@20.0.11": "20.0.11",
     "npm:happy-dom@^21.0.4": "21.0.4",
@@ -1011,8 +1011,8 @@
       "scripts": true,
       "bin": true
     },
-    "fast-check@4.11.1": {
-      "integrity": "sha512-Kj5b8mS4aSm19XLX0jMewF+uixh57G8Uw2kE5vhjXETUuJzAQ6r3j3c3intUplKjbw4q8nq9UkBHeSHw4gw5tA==",
+    "fast-check@5.0.1": {
+      "integrity": "sha512-QhqzI5HwDBlYie0+RelgFvb/M8vadSaq23nAGsVU8KDYrVAog+2xMJ7OOLLhQEsCR4hjQ+UMSNMXaBBnKjZ7fA==",
       "dependencies": [
         "pure-rand"
       ]
@@ -1522,7 +1522,7 @@
       "npm:@sentry/core@^10.78.2",
       "npm:@sentry/deno@^10.78.2",
       "npm:esbuild@~0.28.2",
-      "npm:fast-check@^4.11.1",
+      "npm:fast-check@^5.0.1",
       "npm:fflate@~0.8.4",
       "npm:happy-dom@^21.0.4",
       "npm:intl-messageformat@^12.2.2",
