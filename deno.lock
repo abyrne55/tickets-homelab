@@ -58,7 +58,7 @@
     "npm:happy-dom@^21.0.4": "21.0.4",
     "npm:intl-messageformat@^12.2.2": "12.2.2",
     "npm:jsqr@^1.4.0": "1.4.0",
-    "npm:liquidjs@^10.31.0": "10.31.0",
+    "npm:liquidjs@^10.31.1": "10.31.1",
     "npm:mailgun.js@*": "13.2.0",
     "npm:marked@^18.4.2": "18.4.2",
     "npm:node-fetch@3.3.2": "3.3.2",
@@ -1170,8 +1170,8 @@
         "uc.micro"
       ]
     },
-    "liquidjs@10.31.0": {
-      "integrity": "sha512-6yfvjC3XjxwKDeT/nrHXNlz2bO62RM+bHtbadf4f3o1nGkCQbBfWKh8rg1WIPfc59Te4BJOpY337GvmfaizeHA==",
+    "liquidjs@10.31.1": {
+      "integrity": "sha512-JALKucOUATIZIkG17NVL/bVwuzpuWP99JJpjUAwJuzJJJ32oOOV6+VXCDbamdkzWX432ajXnPo3aXl9fAS6Zwg==",
       "dependencies": [
         "commander"
       ],
@@ -1527,7 +1527,7 @@
       "npm:happy-dom@^21.0.4",
       "npm:intl-messageformat@^12.2.2",
       "npm:jsqr@^1.4.0",
-      "npm:liquidjs@^10.31.0",
+      "npm:liquidjs@^10.31.1",
       "npm:marked@^18.4.2",
       "npm:promise-limit@2.7.0",
       "npm:prosemirror-commands@^1.7.2",
