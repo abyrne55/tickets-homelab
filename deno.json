@@ -62,7 +62,7 @@
     "fast-check": "npm:fast-check@^4.11.1",
     "fflate": "npm:fflate@^0.8.4",
     "happy-dom": "npm:happy-dom@^21.0.4",
-    "intl-messageformat": "npm:intl-messageformat@^12.2.2",
+    "intl-messageformat": "npm:intl-messageformat@^13.0.0",
     "jsqr": "npm:jsqr@^1.4.0",
     "liquidjs": "npm:liquidjs@^10.31.1",
     "marked": "npm:marked@^18.4.2",
