@@ -65,7 +65,7 @@
     "npm:oxc-parser@0.132.0": "0.132.0",
     "npm:postmark@*": "4.0.7",
     "npm:promise-limit@2.7.0": "2.7.0",
-    "npm:prosemirror-commands@^1.7.2": "1.7.2",
+    "npm:prosemirror-commands@^1.7.3": "1.7.3",
     "npm:prosemirror-history@^1.5.3": "1.5.3",
     "npm:prosemirror-inputrules@^1.5.1": "1.5.1",
     "npm:prosemirror-keymap@^1.2.3": "1.2.3",
@@ -1286,8 +1286,8 @@
     "promise-limit@2.7.0": {
       "integrity": "sha512-7nJ6v5lnJsXwGprnGXga4wx6d1POjvi5Qmf1ivTRxTjH4Z/9Czja/UCMLVmB9N93GeWOU93XaFaEt6jbuoagNw=="
     },
-    "prosemirror-commands@1.7.2": {
-      "integrity": "sha512-q6Q6szxqdu9Xd6EcdKsqXghu5nQdZTpB4Q9yd04WRc7/jt763e/rT60Owh0L1GYY+T46o5rD+9lEN36dZS43tw==",
+    "prosemirror-commands@1.7.3": {
+      "integrity": "sha512-0qasJJL5b8qa12ofih8FNsEHHGND83CxKHTYqnkyBB0jZXyeoZCnknJW/TjSs9Tv3l5aHWTnCaPeYI8BdpCIJQ==",
       "dependencies": [
         "prosemirror-model",
         "prosemirror-state",
@@ -1530,7 +1530,7 @@
       "npm:liquidjs@^10.31.1",
       "npm:marked@^18.4.2",
       "npm:promise-limit@2.7.0",
-      "npm:prosemirror-commands@^1.7.2",
+      "npm:prosemirror-commands@^1.7.3",
       "npm:prosemirror-history@^1.5.3",
       "npm:prosemirror-inputrules@^1.5.1",
       "npm:prosemirror-keymap@^1.2.3",
