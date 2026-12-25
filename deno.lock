@@ -60,7 +60,7 @@
     "npm:jsqr@^1.4.0": "1.4.0",
     "npm:liquidjs@^10.31.1": "10.31.1",
     "npm:mailgun.js@*": "13.2.0",
-    "npm:marked@^18.4.2": "18.4.2",
+    "npm:marked@^18.4.4": "18.4.4",
     "npm:node-fetch@3.3.2": "3.3.2",
     "npm:oxc-parser@0.132.0": "0.132.0",
     "npm:postmark@*": "4.0.7",
@@ -1197,8 +1197,8 @@
       ],
       "bin": true
     },
-    "marked@18.4.2": {
-      "integrity": "sha512-EHujIgGWudiac7qfNcbxZNaxyQej0dGsZhcxGzbnO4HeqaAntrvOnVE5RGrDRMMLjnmooblSINei/xD05Ma0wQ==",
+    "marked@18.4.4": {
+      "integrity": "sha512-ckL5Z3LCJOwBqkBvc8CyXeLTQEuudO3UPs7aqAt//ffRQX8vsX/T5aIHmyl4ppMXUwQbZCRzGCQVtlYRgPbGkA==",
       "bin": true
     },
     "math-intrinsics@1.1.0": {
@@ -1528,7 +1528,7 @@
       "npm:intl-messageformat@^12.2.2",
       "npm:jsqr@^1.4.0",
       "npm:liquidjs@^10.31.1",
-      "npm:marked@^18.4.2",
+      "npm:marked@^18.4.4",
       "npm:promise-limit@2.7.0",
       "npm:prosemirror-commands@^1.7.2",
       "npm:prosemirror-history@^1.5.3",
