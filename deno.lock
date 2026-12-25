@@ -70,7 +70,7 @@
     "npm:prosemirror-inputrules@^1.5.1": "1.5.1",
     "npm:prosemirror-keymap@^1.2.3": "1.2.3",
     "npm:prosemirror-markdown@^1.14.3": "1.14.3",
-    "npm:prosemirror-model@^1.25.13": "1.25.13",
+    "npm:prosemirror-model@^1.26.0": "1.26.0",
     "npm:prosemirror-schema-list@^1.6.1": "1.6.1",
     "npm:prosemirror-state@^1.4.3": "1.4.4",
     "npm:prosemirror-state@^1.4.4": "1.4.4",
@@ -1324,8 +1324,8 @@
         "prosemirror-model"
       ]
     },
-    "prosemirror-model@1.25.13": {
-      "integrity": "sha512-MlDMWGjYXaYOeCiO17jcybntCOzPnN+97U0809ke2QsgPtxW3n5/sD6ZKyJONUgMw1iP93ohZTjeKjnRJ7L6kQ==",
+    "prosemirror-model@1.26.0": {
+      "integrity": "sha512-nCbqZZj862Szny6XpxDHRObBxENtGAX598t0bOecSJA0HznoeQ3fDRJAWZ2HYzdydexnnYgJBVBk9h9qLPCz1Q==",
       "dependencies": [
         "orderedmap"
       ]
@@ -1535,7 +1535,7 @@
       "npm:prosemirror-inputrules@^1.5.1",
       "npm:prosemirror-keymap@^1.2.3",
       "npm:prosemirror-markdown@^1.14.3",
-      "npm:prosemirror-model@^1.25.13",
+      "npm:prosemirror-model@^1.26.0",
       "npm:prosemirror-schema-list@^1.6.1",
       "npm:prosemirror-state@^1.4.4",
       "npm:prosemirror-view@^1.42.9",
