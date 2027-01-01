@@ -37,7 +37,7 @@
     "npm:@biomejs/biome@2.4.16": "2.4.16",
     "npm:@biomejs/biome@2.4.8": "2.4.8",
     "npm:@botpoison/browser@^1.2.0": "1.2.0",
-    "npm:@formatjs/icu-messageformat-parser@^3.5.23": "3.5.23",
+    "npm:@formatjs/icu-messageformat-parser@^3.5.23": "3.5.24",
     "npm:@iframe-resizer/child@^5.5.9": "5.5.9",
     "npm:@iframe-resizer/parent@^5.5.9": "5.5.9",
     "npm:@jsquash/jpeg@^1.6.0": "1.6.0",
@@ -56,7 +56,7 @@
     "npm:fflate@~0.8.4": "0.8.4",
     "npm:happy-dom@20.0.11": "20.0.11",
     "npm:happy-dom@^21.0.4": "21.0.4",
-    "npm:intl-messageformat@^12.2.2": "12.2.2",
+    "npm:intl-messageformat@^13.1.0": "13.1.0",
     "npm:jsqr@^1.4.0": "1.4.0",
     "npm:liquidjs@^10.31.2": "10.31.2",
     "npm:mailgun.js@*": "13.2.0",
@@ -471,14 +471,14 @@
     "@formatjs/fast-memoize@3.1.8": {
       "integrity": "sha512-Y9YFFfeBDkAWmLWD3LVNHbHlyELsP2lYRNoY6+QhtPh1/ujCiX5QYBzAqe0cWdkCxKVezHLt0qjWz1veEUV7UA=="
     },
-    "@formatjs/icu-messageformat-parser@3.5.23": {
-      "integrity": "sha512-iB1fYfhtSGd8uH9A8b1m01Ujcv6QtQnJasefP3jPApmz72L/zNipzf3BdoinTMd1xuviVChjUJWL60iTwjUQ+w==",
+    "@formatjs/icu-messageformat-parser@3.5.24": {
+      "integrity": "sha512-1gjHwcQ+lAWoWcUbMYT8CMq+IRLJUsrHduWgeHrLpySeY5EugD5yIEIcwgysPM3rvnC1OL2Vbxg5Al03igGidg==",
       "dependencies": [
         "@formatjs/icu-skeleton-parser"
       ]
     },
-    "@formatjs/icu-skeleton-parser@2.1.13": {
-      "integrity": "sha512-IdAJ9NrHn7AF0zqncD9UpxQozTYyJtbwwrZnJMEKVxTcOOXtVkUb2XYTpNOGTAv58NCsk0rjRB9G+i2SvBmGAQ=="
+    "@formatjs/icu-skeleton-parser@2.2.0": {
+      "integrity": "sha512-aFO/ICKVRpulG8b4dIh5cIGwmV1WoYcWyQPWaf4NNg5THV6dt1audtbXiN7P18sviOBy5hOj9J024gwWZ+O0gQ=="
     },
     "@iframe-resizer/child@5.5.9": {
       "integrity": "sha512-kX4GeGvlfu9S0XfDgSEy+O36q6qFz17kslLYdBT1evBTCK7Q3ETYtZMzVnHlB5PKc9co699kWEZbmpUGtE9IQw==",
@@ -1122,8 +1122,8 @@
     "immutable@5.2.1": {
       "integrity": "sha512-CgXNM1BhKqpMjFHTyqQSk09OWqzHNJ/U4BdeBgXoBdR2DdgBdOSv131cO1/YMgzopqnka3B/i949UaMLEKUxOA=="
     },
-    "intl-messageformat@12.2.2": {
-      "integrity": "sha512-tDkCDsIeW9iuvFeowjsbwmGZbYUbnqVkanDlgkzUZl1H5Um7Tp7OJEHNeUpW5MQo5MxEM2XzPt8IZJ5TFv47YQ==",
+    "intl-messageformat@13.1.0": {
+      "integrity": "sha512-vAhf1xI1ySo58j4X7V/rAMK/cjG5+wGWOp1UApHPEW9hFx2lZSFRmg0BGBca4QBNZrSphYR3sUM1PN0L3ekyJg==",
       "dependencies": [
         "@formatjs/fast-memoize",
         "@formatjs/icu-messageformat-parser"
@@ -1525,7 +1525,7 @@
       "npm:fast-check@^4.11.1",
       "npm:fflate@~0.8.4",
       "npm:happy-dom@^21.0.4",
-      "npm:intl-messageformat@^12.2.2",
+      "npm:intl-messageformat@^13.1.0",
       "npm:jsqr@^1.4.0",
       "npm:liquidjs@^10.31.2",
       "npm:marked@^18.4.4",
