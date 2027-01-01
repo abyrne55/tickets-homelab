@@ -36,7 +36,7 @@
     "#test/": "./test/",
     "#types": "./src/shared/types.ts",
     "@botpoison/browser": "npm:@botpoison/browser@^1.2.0",
-    "@formatjs/icu-messageformat-parser": "npm:@formatjs/icu-messageformat-parser@^3.5.23",
+    "@formatjs/icu-messageformat-parser": "npm:@formatjs/icu-messageformat-parser@^3.5.24",
     "@iframe-resizer/child": "npm:@iframe-resizer/child@^5.5.9",
     "@iframe-resizer/parent": "npm:@iframe-resizer/parent@^5.5.9",
     "@jsquash/jpeg/": "npm:/@jsquash/jpeg@^1.6.0/",
