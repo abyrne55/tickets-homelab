@@ -74,7 +74,7 @@
     "npm:prosemirror-schema-list@^1.6.1": "1.6.1",
     "npm:prosemirror-state@^1.4.3": "1.4.4",
     "npm:prosemirror-state@^1.4.4": "1.4.4",
-    "npm:prosemirror-view@^1.42.9": "1.42.9",
+    "npm:prosemirror-view@^1.46.0": "1.46.0",
     "npm:resend@*": "6.12.4",
     "npm:sass@^1.109.0": "1.109.0",
     "npm:stripe@~22.1.1": "22.1.1",
@@ -1346,14 +1346,14 @@
         "prosemirror-view"
       ]
     },
-    "prosemirror-transform@1.12.0": {
-      "integrity": "sha512-GxboyN4AMIsoHNtz5uf2r2Ru551i5hWeCMD6E2Ib4Eogqoub0NflniaBPVQ4MrGE5yZ8JV9tUHg9qcZTTrcN4w==",
+    "prosemirror-transform@1.14.0": {
+      "integrity": "sha512-jlK8a3GCPkk7KsFPR6I5FhSXL7PuwcIskvXXEFYf6GirCaXh7DIfkEO+fVgHSBRLVIIjuEOP7aZjeu/REJNYOA==",
       "dependencies": [
         "prosemirror-model"
       ]
     },
-    "prosemirror-view@1.42.9": {
-      "integrity": "sha512-bKbfzeKZOu2H2JQU2TaJmYu6EBcor3VnGIR4jR31cbEt1ztUnfUB6bKGV1+fJzOJdrVWR+tRU0208zM3oQx4wA==",
+    "prosemirror-view@1.46.0": {
+      "integrity": "sha512-roml193dTwXi1JHxLjCWSxqrA1WEquhCE3czpXbOYwDOl0GKFXRBOZUq88tB/FxaVodDPukMF5BV62yjjnVisA==",
       "dependencies": [
         "prosemirror-model",
         "prosemirror-state",
@@ -1538,7 +1538,7 @@
       "npm:prosemirror-model@^1.26.0",
       "npm:prosemirror-schema-list@^1.6.1",
       "npm:prosemirror-state@^1.4.4",
-      "npm:prosemirror-view@^1.42.9",
+      "npm:prosemirror-view@^1.46.0",
       "npm:sass@^1.109.0",
       "npm:stripe@~22.1.1",
       "npm:temporal-polyfill@^1.0.9",
